@@ -1,0 +1,19 @@
+{
+  "name": "Clipboard Inspector",
+  "outputfilename": "Clipboard Inspector",
+  "frontend:install": "npm ci --legacy-peer-deps",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "bestlzk",
+    "email": "linzhikang2013@gmail.com"
+  },
+  "info": {
+    "companyName": "",
+    "productName": "clipboard-inspector",
+    "productVersion": "0.0.0",
+    "copyright": "Copyright (c) 2026 bestlzk. All rights reserved.",
+    "comments": ""
+  }
+}

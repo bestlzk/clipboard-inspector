@@ -1,0 +1,1 @@
+export const TEXTAREA_DISPLAY_LIMIT_BYTES = 256 * 1024
