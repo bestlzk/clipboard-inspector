@@ -1,5 +1,7 @@
 # Clipboard Inspector
 
+![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)
+
 本项目是一个本地剪贴板检查工具，包含两个入口：
 
 - CLI：命令行读写剪贴板，入口在 `./cmd/clipi`
